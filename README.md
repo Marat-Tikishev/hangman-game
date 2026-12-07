@@ -16,10 +16,9 @@
 ## Как запустить
 1. Запустите основной цикл: `python main.py`
 
-## Статус
-В разработке.
-
 <img width="407" height="379" alt="Ведите слово" src="https://github.com/user-attachments/assets/f041b190-1928-4642-a8ed-68de7c14cdec" />
 
 <img width="518" height="488" alt="Вы проиграли" src="https://github.com/user-attachments/assets/a357ae11-5b6a-48cf-b820-a5f3115941ba" />
 
+## Статус
+В разработке.
