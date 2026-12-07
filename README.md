@@ -1,3 +1,4 @@
+<img width="407" height="379" alt="Без имени" src="https://github.com/user-attachments/assets/44fcd481-ac8a-49c9-8d45-e2acb60d4872" />
 # hangman-game
 
 Игра «Виселица».
